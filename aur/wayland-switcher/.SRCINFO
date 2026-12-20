@@ -1,0 +1,17 @@
+pkgbase = wayland-switcher
+	pkgdesc = Switch individual applications between Wayland and XWayland (X11)
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://aur.archlinux.org/packages/wayland-switcher
+	arch = x86_64
+	license = MIT
+	makedepends = cmake
+	makedepends = qt6-base
+	makedepends = qt6-declarative
+	depends = python
+	depends = qt6-declarative
+	options = !debug
+	source = wayland-switcher-0.1.0.tar.gz
+	sha256sums = f51991a88fc127927e423291cd11507599a094c8b69abf7b33505874cf3b3706
+
+pkgname = wayland-switcher
