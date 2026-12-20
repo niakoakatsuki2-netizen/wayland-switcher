@@ -49,6 +49,26 @@ This installs `wayland-switcher` (GUI launcher, Python backend, desktop entry
 and icon), so you can start it from the app launcher or by running
 `wayland-switcher`.
 
+### Personal pacman repository (GitHub Pages)
+
+While AUR registration is closed, the package is also published in a personal
+pacman repository:
+
+```ini
+[wayland-switcher]
+SigLevel = Optional TrustAll
+Server = https://niakoakatsuki2-netizen.github.io/wayland-switcher
+```
+
+Add this block to `/etc/pacman.conf`, then install with:
+
+```bash
+sudo pacman -Sy wayland-switcher
+```
+
+The repository is unsigned (`Optional TrustAll`); remove the block from
+`/etc/pacman.conf` if you switch to the AUR package later.
+
 ## Requirements
 
 - Linux x86_64 with **python3** and **Qt 6** runtime libraries (Qt Quick,
