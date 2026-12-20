@@ -21,6 +21,34 @@ terminal UI, and a CLI.
 - Every change is backed up under `~/.config/wayland-switcher/backups/`, so
   `--revert` restores the original file (or removes one it created).
 
+## Installation
+
+### AppImage (ready to run)
+
+Download `wayland-switcher.AppImage` from the
+[latest release](https://github.com/niakoakatsuki2-netizen/wayland-switcher/releases/latest),
+then:
+
+```bash
+chmod +x wayland-switcher.AppImage
+./wayland-switcher.AppImage
+```
+
+### Arch package (PKGBUILD)
+
+The AUR submission is pending (AUR registration is temporarily closed).
+Until then, build the package from the included `PKGBUILD`:
+
+```bash
+git clone https://github.com/niakoakatsuki2-netizen/wayland-switcher.git
+cd wayland-switcher/aur/wayland-switcher
+makepkg -si
+```
+
+This installs `wayland-switcher` (GUI launcher, Python backend, desktop entry
+and icon), so you can start it from the app launcher or by running
+`wayland-switcher`.
+
 ## Requirements
 
 - Linux x86_64 with **python3** and **Qt 6** runtime libraries (Qt Quick,
